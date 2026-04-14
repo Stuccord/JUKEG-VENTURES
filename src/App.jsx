@@ -37,21 +37,21 @@ function useVisible(threshold = 0.15) {
 // --- Products Data ---
 const products = [
   {
-    img: '/images/product_oil.png',
+    img: '/images/product_oil.jpg',
     name: 'Cold-Pressed Virgin Coconut Oil',
     desc: 'Pure, unrefined oil extracted from fresh coconut kernels without high heat or chemicals. Retains all natural nutrients and aroma.',
     features: ['Culinary & Food Processing', 'Cosmetics & Pharmaceuticals', 'Rich in Lauric Acid (MCTs)'],
     icon: '🫙',
   },
   {
-    img: '/images/product_feed.png',
+    img: '/images/product_feed.jpg',
     name: 'Coconut Meal Feed',
     desc: 'High-protein livestock feed derived from our cold-press extraction process. Ideal for sustainable, nutrition-dense agricultural operations.',
     features: ['Poultry & Livestock', 'Aquaculture Nutrition', 'High Protein & Fibre'],
     icon: '🌾',
   },
   {
-    img: '/images/product_charcoal.png',
+    img: '/images/product_charcoal.jpg',
     name: 'Coconut Shell Charcoal',
     desc: 'Eco-friendly, clean-burning charcoal produced from coconut shells. High caloric value with minimal smoke and ash residue.',
     features: ['Cooking & BBQ Grade', 'Industrial Filtration', 'Carbon-Neutral Production'],
@@ -149,7 +149,7 @@ export default function App() {
       {/* ── HERO ── */}
       <section id="home" className="hero">
         <img
-          src="/images/hero.png"
+          src="/images/hero.jpg"
           alt="Coconut plantation Ghana"
           className="hero-bg"
         />
@@ -208,7 +208,7 @@ export default function App() {
             </div>
             <div className="about-img-wrap">
               <img
-                src="/images/about.png"
+                src="/images/about.jpg"
                 alt="Farmers in Ghana"
               />
             </div>
@@ -293,7 +293,7 @@ export default function App() {
           <div className="split-grid reverse">
             <div className="about-img-wrap">
               <img
-                src="/images/eco.png"
+                src="/images/eco.jpg"
                 alt="Eco-friendly production"
               />
             </div>
